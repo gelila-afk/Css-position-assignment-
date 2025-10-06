@@ -1,0 +1,59 @@
+/* Body setup */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Courier New", monospace; /* New font style */
+  position: relative;
+  background: #f0f0f0; /* light background */
+}
+
+/* General box style */
+div {
+  position: absolute;
+  padding: 20px 28px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #222;           /* Dark font color */
+  background: #ddd;      /* default fallback */
+  margin: 40px;          /* new margin */
+  border: 2px solid #222;
+}
+
+/* Unique colors for each box */
+.top-left {
+  top: 0;
+  left: 0;
+  background: #f94144;   /* Bright red */
+  color: #fff;
+}
+
+.top-right {
+  top: 0;
+  right: 0;
+  background: #90be6d;   /* Fresh green */
+  color: #fff;
+}
+
+.bottom-left {
+  bottom: 0;
+  left: 0;
+  background: #577590;   /* Cool blue-gray */
+  color: #fff;
+}
+
+.bottom-right {
+  bottom: 0;
+  right: 0;
+  background: #f9c74f;   /* Warm yellow */
+  color: #000;
+}
+
+.center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #277da1;   /* Deep aqua blue */
+  color: #fff;
+  padding: 30px 40px;    /* Bigger padding for center */
+  border-radius: 15px;
+}
